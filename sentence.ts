@@ -1,0 +1,1 @@
+export const SENTENCE = "Prod Is Down (we tested in prod, successfully)";
